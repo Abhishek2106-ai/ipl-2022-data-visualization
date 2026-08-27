@@ -2,8 +2,6 @@
 
 This is a project I made to practice data visualization using Pandas, Matplotlib and Seaborn on IPL 2022 match data.
 
-I learned the basics from the Complete Data Visualization Course for Beginners (Matplotlib & Seaborn) by Sheryians AI School, and then used what I learned to analyze this dataset on my own.
-
 ## What I analyzed
 
 - Which team won the most matches
@@ -44,7 +42,3 @@ pip install pandas matplotlib seaborn
 - Quinton de Kock had the highest individual score
 - Kuldeep Yadav won the most Player of the Match awards
 - Wankhede Stadium hosted the most matches
-
-## Credit
-
-Learned the visualization basics from Sheryians AI School's course, then practiced and extended it on this IPL dataset myself.
